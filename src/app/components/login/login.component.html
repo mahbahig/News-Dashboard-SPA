@@ -1,0 +1,17 @@
+<h2 class="text-center mb-5">Login</h2>
+<div class="form-floating mb-3">
+    <input type="email" class="form-control rounded-5 border-2 ps-4" id="email" placeholder="name@example.com"/>
+    <label class="ms-3" for="email" id="custom-label" >Email address</label>
+</div>
+<div class="form-floating">
+    <input type="password" class="form-control rounded-5 border-2 ps-4" id="password" placeholder="Password"/>
+    <label class="ms-3" for="password" id="custom-label">Password</label>
+</div>
+<div class="d-flex justify-content-center">
+    <button onclick="validateLoginData()" class="btn btn-light mt-4 mx-auto col-md-3 rounded-5 fw-medium">Login</button>
+</div>
+<p class="text-center mt-3 mb-0"> Don't have an account? 
+    <button class="btn btn-primary mx-auto" onclick="changePage('register')">Register</button>
+</p>
+
+<script src="login.component.js"></script>

@@ -1,0 +1,27 @@
+<h2 class="text-center mb-5">Register</h2>
+<div class="form-floating mb-3">
+    <input type="text" class="form-control bg-transparent rounded-5 border-2 ps-4"
+        id="name" placeholder="Name">
+    <label class="ms-3" for="name" class= "bg-transparent" id="custom-label">Name</label>
+</div>
+<div class="form-floating mb-3">
+    <input type="email" class="form-control bg-transparent rounded-5 border-2 ps-4"
+        id="email" placeholder="name@example.com">
+    <label class="ms-3" for="email" class= "bg-transparent" id="custom-label">Email address</label>
+</div>
+<div class="form-floating mb-3">
+    <input type="password" class="form-control bg-transparent rounded-5 border-2 ps-4"
+        id="password" placeholder="Password">
+    <label class="ms-3" for="password" class= "bg-transparent" id="custom-label">Password</label>
+</div>
+<div class="form-floating">
+    <input type="password" class="form-control bg-transparent rounded-5 border-2 ps-4"
+        id="confirmPassword" placeholder="Password">
+    <label class="ms-3" for="confirmPassword" class= "bg-transparent" id="custom-label">Confirm Password</label>
+</div>
+<div class="d-flex justify-content-center">
+    <button onclick="validateRegisterData();" class="btn btn-light mt-4 w-25 mx-auto rounded-5 fw-medium">Register</button>
+</div>
+<p class="text-center  mt-3 mb-0">Don't have an account? <button class="btn btn-primary" onclick="changePage('login')" class="">Login</button></p>
+
+<script src="register.component.js"></script>
